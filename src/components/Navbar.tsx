@@ -41,9 +41,6 @@ export function Navbar() {
     <header className={`navbar ${bergulir || menuBuka ? 'navbar--solid' : ''}`}>
       <div className="wrap navbar__isi">
         <Link to="/" className="logo" onClick={() => setMenuBuka(false)}>
-          <span className="logo__ikon">
-            <Icon name="play" size={14} isi />
-          </span>
           {config.appName}
         </Link>
 
